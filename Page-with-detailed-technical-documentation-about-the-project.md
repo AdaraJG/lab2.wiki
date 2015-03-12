@@ -1,0 +1,2 @@
+#### _Page with detailed technical documentation about the project, including third-party libraries used, architecture project, a description of the sources of information, etc._
+In connection with the initial stages of program development information will be added later.
