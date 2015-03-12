@@ -1,0 +1,1 @@
+This project expect writing material for laboratory work in modeling. Need to develop a 3-5 queuing systems, single-channel QS, multi-channel QS and QS with priority service. Students expected to work on the collection of statistics of different SMO.
