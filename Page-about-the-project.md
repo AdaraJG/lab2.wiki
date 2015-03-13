@@ -1,3 +1,3 @@
 #### _Page about the project, its features and what problem the project is trying to solve_
-This project expect writing material for laboratory work in modeling. Need to develop a 3-5 queuing systems, single-channel QS, multi-channel QS and QS with priority service. Students expected to work on the collection of statistics of different SMO.
+This project expect writing material for laboratory work in modeling. Development of material for laboratory studies of queuing systems. Work is needed to introduce students with the system AnyLogic. Need to develop a 3-5 queuing systems, single-channel queuing system(development process is presented in the picture below), multi-channel queuing systems and queuing system with priority service. Students expected to work on the collection of statistics of different queuing systems.
 ![Одноканальная СМО](https://cs7065.vk.me/c622428/v622428398/21e3d/wWsRSqvKrig.jpg)
